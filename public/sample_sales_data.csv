@@ -1,0 +1,121 @@
+Date,Product,Category,Region,Units,UnitPrice,Revenue,RepName
+2024-01-05,Laptop Pro X1,Electronics,North,12,1299,15588,Alice Johnson
+2024-01-08,Wireless Mouse,Accessories,South,85,29,2465,Bob Smith
+2024-01-10,Office Chair Ergo,Furniture,East,18,449,8082,Carol Davis
+2024-01-12,Monitor 27",Electronics,West,24,399,9576,David Lee
+2024-01-15,Laptop Pro X1,Electronics,South,9,1299,11691,Alice Johnson
+2024-01-18,Desk Lamp LED,Accessories,North,60,45,2700,Eva Martinez
+2024-01-20,Standing Desk,Furniture,West,7,799,5593,Frank Wilson
+2024-01-22,Keyboard Mech,Accessories,East,40,149,5960,Bob Smith
+2024-01-25,Laptop Pro X1,Electronics,North,15,1299,19485,Alice Johnson
+2024-01-28,Monitor 27",Electronics,South,19,399,7581,Carol Davis
+2024-02-02,Wireless Mouse,Accessories,West,92,29,2668,David Lee
+2024-02-05,Office Chair Ergo,Furniture,North,22,449,9878,Eva Martinez
+2024-02-08,Laptop Pro X1,Electronics,East,11,1299,14289,Frank Wilson
+2024-02-10,Desk Lamp LED,Accessories,South,75,45,3375,Alice Johnson
+2024-02-14,Standing Desk,Furniture,North,10,799,7990,Bob Smith
+2024-02-16,Monitor 27",Electronics,West,28,399,11172,Carol Davis
+2024-02-18,Keyboard Mech,Accessories,East,55,149,8195,David Lee
+2024-02-22,Laptop Pro X1,Electronics,South,13,1299,16887,Eva Martinez
+2024-02-25,Wireless Mouse,Accessories,North,110,29,3190,Frank Wilson
+2024-02-28,Office Chair Ergo,Furniture,West,16,449,7184,Alice Johnson
+2024-03-03,Laptop Pro X1,Electronics,East,20,1299,25980,Bob Smith
+2024-03-06,Monitor 27",Electronics,North,32,399,12768,Carol Davis
+2024-03-09,Desk Lamp LED,Accessories,South,88,45,3960,David Lee
+2024-03-12,Standing Desk,Furniture,East,12,799,9588,Eva Martinez
+2024-03-15,Wireless Mouse,Accessories,West,98,29,2842,Frank Wilson
+2024-03-18,Keyboard Mech,Accessories,North,62,149,9238,Alice Johnson
+2024-03-20,Office Chair Ergo,Furniture,South,25,449,11225,Bob Smith
+2024-03-24,Laptop Pro X1,Electronics,West,17,1299,22083,Carol Davis
+2024-03-27,Monitor 27",Electronics,East,21,399,8379,David Lee
+2024-03-30,Standing Desk,Furniture,North,14,799,11186,Eva Martinez
+2024-04-02,Laptop Pro X1,Electronics,South,22,1299,28578,Frank Wilson
+2024-04-05,Wireless Mouse,Accessories,East,105,29,3045,Alice Johnson
+2024-04-08,Desk Lamp LED,Accessories,West,70,45,3150,Bob Smith
+2024-04-11,Monitor 27",Electronics,North,35,399,13965,Carol Davis
+2024-04-14,Office Chair Ergo,Furniture,South,28,449,12572,David Lee
+2024-04-17,Keyboard Mech,Accessories,East,68,149,10132,Eva Martinez
+2024-04-20,Laptop Pro X1,Electronics,West,19,1299,24681,Frank Wilson
+2024-04-23,Standing Desk,Furniture,North,16,799,12784,Alice Johnson
+2024-04-26,Monitor 27",Electronics,South,26,399,10374,Bob Smith
+2024-04-29,Wireless Mouse,Accessories,West,120,29,3480,Carol Davis
+2024-05-02,Laptop Pro X1,Electronics,East,25,1299,32475,David Lee
+2024-05-05,Desk Lamp LED,Accessories,North,95,45,4275,Eva Martinez
+2024-05-08,Office Chair Ergo,Furniture,West,30,449,13470,Frank Wilson
+2024-05-11,Keyboard Mech,Accessories,South,72,149,10728,Alice Johnson
+2024-05-14,Monitor 27",Electronics,East,38,399,15162,Bob Smith
+2024-05-17,Laptop Pro X1,Electronics,North,28,1299,36372,Carol Davis
+2024-05-20,Wireless Mouse,Accessories,South,130,29,3770,David Lee
+2024-05-23,Standing Desk,Furniture,East,18,799,14382,Eva Martinez
+2024-05-26,Monitor 27",Electronics,West,30,399,11970,Frank Wilson
+2024-05-29,Office Chair Ergo,Furniture,North,33,449,14817,Alice Johnson
+2024-06-02,Laptop Pro X1,Electronics,South,30,1299,38970,Bob Smith
+2024-06-05,Keyboard Mech,Accessories,West,80,149,11920,Carol Davis
+2024-06-08,Desk Lamp LED,Accessories,East,100,45,4500,David Lee
+2024-06-11,Monitor 27",Electronics,North,40,399,15960,Eva Martinez
+2024-06-14,Office Chair Ergo,Furniture,South,35,449,15715,Frank Wilson
+2024-06-17,Laptop Pro X1,Electronics,East,24,1299,31176,Alice Johnson
+2024-06-20,Wireless Mouse,Accessories,North,140,29,4060,Bob Smith
+2024-06-23,Standing Desk,Furniture,West,20,799,15980,Carol Davis
+2024-06-26,Monitor 27",Electronics,South,33,399,13167,David Lee
+2024-06-29,Keyboard Mech,Accessories,East,85,149,12665,Eva Martinez
+2024-07-03,Laptop Pro X1,Electronics,North,32,1299,41568,Frank Wilson
+2024-07-06,Wireless Mouse,Accessories,South,145,29,4205,Alice Johnson
+2024-07-09,Office Chair Ergo,Furniture,West,38,449,17062,Bob Smith
+2024-07-12,Desk Lamp LED,Accessories,East,108,45,4860,Carol Davis
+2024-07-15,Monitor 27",Electronics,North,42,399,16758,David Lee
+2024-07-18,Keyboard Mech,Accessories,South,90,149,13410,Eva Martinez
+2024-07-21,Laptop Pro X1,Electronics,West,27,1299,35073,Frank Wilson
+2024-07-24,Standing Desk,Furniture,East,22,799,17578,Alice Johnson
+2024-07-27,Monitor 27",Electronics,South,36,399,14364,Bob Smith
+2024-07-30,Wireless Mouse,Accessories,West,155,29,4495,Carol Davis
+2024-08-02,Laptop Pro X1,Electronics,North,35,1299,45465,David Lee
+2024-08-05,Office Chair Ergo,Furniture,East,40,449,17960,Eva Martinez
+2024-08-08,Desk Lamp LED,Accessories,South,115,45,5175,Frank Wilson
+2024-08-11,Monitor 27",Electronics,West,44,399,17556,Alice Johnson
+2024-08-14,Keyboard Mech,Accessories,North,95,149,14155,Bob Smith
+2024-08-17,Laptop Pro X1,Electronics,South,30,1299,38970,Carol Davis
+2024-08-20,Wireless Mouse,Accessories,East,160,29,4640,David Lee
+2024-08-23,Standing Desk,Furniture,North,25,799,19975,Eva Martinez
+2024-08-26,Monitor 27",Electronics,East,38,399,15162,Frank Wilson
+2024-08-29,Office Chair Ergo,Furniture,South,42,449,18858,Alice Johnson
+2024-09-02,Laptop Pro X1,Electronics,West,38,1299,49362,Bob Smith
+2024-09-05,Keyboard Mech,Accessories,East,100,149,14900,Carol Davis
+2024-09-08,Desk Lamp LED,Accessories,North,120,45,5400,David Lee
+2024-09-11,Monitor 27",Electronics,South,46,399,18354,Eva Martinez
+2024-09-14,Office Chair Ergo,Furniture,West,45,449,20205,Frank Wilson
+2024-09-17,Laptop Pro X1,Electronics,East,33,1299,42867,Alice Johnson
+2024-09-20,Wireless Mouse,Accessories,South,165,29,4785,Bob Smith
+2024-09-23,Standing Desk,Furniture,East,28,799,22372,Carol Davis
+2024-09-26,Monitor 27",Electronics,North,48,399,19152,David Lee
+2024-09-29,Keyboard Mech,Accessories,West,105,149,15645,Eva Martinez
+2024-10-02,Laptop Pro X1,Electronics,South,40,1299,51960,Frank Wilson
+2024-10-05,Wireless Mouse,Accessories,North,170,29,4930,Alice Johnson
+2024-10-08,Office Chair Ergo,Furniture,East,48,449,21552,Bob Smith
+2024-10-11,Desk Lamp LED,Accessories,West,125,45,5625,Carol Davis
+2024-10-14,Monitor 27",Electronics,North,50,399,19950,David Lee
+2024-10-17,Keyboard Mech,Accessories,South,110,149,16390,Eva Martinez
+2024-10-20,Laptop Pro X1,Electronics,West,36,1299,46764,Frank Wilson
+2024-10-23,Standing Desk,Furniture,North,30,799,23970,Alice Johnson
+2024-10-26,Monitor 27",Electronics,East,44,399,17556,Bob Smith
+2024-10-29,Wireless Mouse,Accessories,South,180,29,5220,Carol Davis
+2024-11-02,Laptop Pro X1,Electronics,East,45,1299,58455,David Lee
+2024-11-05,Office Chair Ergo,Furniture,West,52,449,23348,Eva Martinez
+2024-11-08,Desk Lamp LED,Accessories,North,135,45,6075,Frank Wilson
+2024-11-11,Monitor 27",Electronics,South,55,399,21945,Alice Johnson
+2024-11-14,Keyboard Mech,Accessories,East,118,149,17582,Bob Smith
+2024-11-17,Laptop Pro X1,Electronics,North,42,1299,54558,Carol Davis
+2024-11-20,Wireless Mouse,Accessories,West,190,29,5510,David Lee
+2024-11-23,Standing Desk,Furniture,South,33,799,26367,Eva Martinez
+2024-11-26,Monitor 27",Electronics,West,52,399,20748,Frank Wilson
+2024-11-29,Office Chair Ergo,Furniture,East,55,449,24695,Alice Johnson
+2024-12-02,Laptop Pro X1,Electronics,South,50,1299,64950,Bob Smith
+2024-12-05,Keyboard Mech,Accessories,North,125,149,18625,Carol Davis
+2024-12-08,Desk Lamp LED,Accessories,East,145,45,6525,David Lee
+2024-12-11,Monitor 27",Electronics,North,60,399,23940,Eva Martinez
+2024-12-14,Office Chair Ergo,Furniture,West,58,449,26042,Frank Wilson
+2024-12-17,Laptop Pro X1,Electronics,East,45,1299,58455,Alice Johnson
+2024-12-20,Wireless Mouse,Accessories,North,200,29,5800,Bob Smith
+2024-12-23,Standing Desk,Furniture,West,38,799,30362,Carol Davis
+2024-12-26,Monitor 27",Electronics,South,58,399,23142,David Lee
+2024-12-29,Keyboard Mech,Accessories,East,132,149,19668,Eva Martinez
